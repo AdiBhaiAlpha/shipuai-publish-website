@@ -1,0 +1,34 @@
+# Android-only source, Gradle wrapper, keystores, and debug artifacts
+app/
+gradle/
+gradlew
+gradlew.bat
+build.gradle.kts
+settings.gradle.kts
+gradle.properties
+debug.keystore
+debug.keystore.base64
+.gradle/
+.build-outputs/
+
+# Unused Play Store AAB & duplicate APK in /dist (website serves /public/downloads/shipuai.apk)
+dist/
+
+# Unused Android preview screenshots inside public/
+public/assets/
+
+# Firebase CLI / emulator test & AI Studio platform metadata
+.aistudio/
+.github/
+firebase.json
+firebase-blueprint.json
+firestore.rules
+firestore.test.js
+metadata.json
+workspace/
+
+# Local build & env files
+.env
+.env.example
+node_modules/
+build-web/
